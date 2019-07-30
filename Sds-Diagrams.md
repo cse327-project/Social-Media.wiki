@@ -1,3 +1,9 @@
+# Settings SequenceDiagram
+![](https://i.imgur.com/KmwSoQ6.png)
+# Reply SequenceDiagram
+![](https://i.imgur.com/kqzS7va.png)
+# Comment SequenceDiagram 
+![](https://i.imgur.com/fAQCfpW.png)
 # Like SequenceDiagram
 ![](https://i.imgur.com/F2UApX2.png)
 # Status SequenceDiagram
