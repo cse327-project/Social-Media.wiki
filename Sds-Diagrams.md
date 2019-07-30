@@ -1,8 +1,8 @@
-#likeSequenceDiagram
+# Like SequenceDiagram
 ![](https://i.imgur.com/F2UApX2.png)
-#StatusSequenceDiagram
+# Status SequenceDiagram
 ![](https://i.imgur.com/UNLA0xx.png)
-#CreateAccount
+# Create Account
 ![](https://i.imgur.com/16ZsHSy.png)
 # Sequence Diagram
 ![](https://i.imgur.com/Cr4OPJe.png)
